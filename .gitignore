@@ -1,0 +1,14 @@
+# Ignore Python virtual environment
+venv/
+
+# Ignore MacOS system files
+.DS_Store
+
+# Ignore Python cache folders
+__pycache__/
+
+# Ignore compiled Python files
+*.pyc
+
+# Ignore VS Code workspace settings
+.vscode/
